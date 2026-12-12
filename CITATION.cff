@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Si utilizas este dataset o su compilación bibliográfica en tesis o artículos, cítalo con los metadatos siguientes."
+type: dataset
+title: "Dataset de 21 bulos educativos y referencias verificadas (Didáctica con Viveza Criolla)"
+authors:
+  - family-names: "Andia Valverde"
+    given-names: "Luis Alfredo"
+version: "1.1.0"
+date-released: "2026-12-11"
+url: "https://github.com/andialuis/dataset-neuromitos-apa7"
+repository-code: "https://github.com/andialuis/dataset-neuromitos-apa7"
+license: MIT
+keywords:
+  - "neuromitos"
+  - "educación basada en evidencia"
+  - "psicopedagogía"
+  - "inteligencia artificial educativa"
+  - "didáctica"
+  - "Bolivia"
+preferred-citation:
+  type: book
+  authors:
+    - family-names: "Andia Valverde"
+      given-names: "Luis Alfredo"
+  title: "Didáctica con Viveza Criolla: El camino del maestro para que un robot no lo reemplace"
+  year: 2026
+  publisher: "Edición de Autor"
+  url: "https://andialuis.com/libro"

@@ -1,0 +1,82 @@
+{
+  "profile": "tabular-data-package",
+  "name": "dataset-neuromitos-apa7",
+  "title": "21 Bulos Educativos y Referencias Verificadas (Didáctica con Viveza Criolla)",
+  "version": "1.1.0",
+  "licenses": [
+    {
+      "name": "MIT",
+      "path": "LICENSE"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Didáctica con Viveza Criolla — Apéndice I",
+      "path": "https://andialuis.com/libro"
+    }
+  ],
+  "resources": [
+    {
+      "name": "mitos_21",
+      "path": "mitos_21.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 1,
+              "maximum": 21
+            }
+          },
+          {
+            "name": "categoria",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "bulo_educativo",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "evidencia_cientifica",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "estrategia_aula",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "capitulos_libro",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "claves_bib",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

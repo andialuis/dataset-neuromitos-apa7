@@ -1,0 +1,265 @@
+{
+  "obra": "Didáctica con Viveza Criolla: El camino del maestro para que un robot no lo reemplace",
+  "autor": "Luis Alfredo Andia Valverde",
+  "version": "1.1.0",
+  "url_obra": "https://andialuis.com/libro",
+  "total": 21,
+  "mitos": [
+    {
+      "id": 1,
+      "categoria": "Clima escolar y emoción",
+      "bulo_educativo": "«La letra con sangre entra» (castigo o rigor por miedo)",
+      "evidencia_cientifica": "El cortisol bloquea el hipocampo y la corteza prefrontal en exámenes; el estrés deteriora la memoria flexible.",
+      "estrategia_aula": "Exigencia alta con seguridad psicológica: preguntar sin humillar y corregir fallos antes de calificar.",
+      "capitulos_libro": "I, IV, X",
+      "claves_bib": [
+        "vogel2016learning",
+        "pekrun2006control",
+        "martin2003humor"
+      ]
+    },
+    {
+      "id": 2,
+      "categoria": "Didáctica e instrucción",
+      "bulo_educativo": "Silencio absoluto e inmovilidad en fila (modelo lancasteriano)",
+      "evidencia_cientifica": "En 225 estudios universitarios en ciencias, ingeniería y matemática, la clase expositiva pasiva eleva en 55 % relativo el riesgo de reprobación frente al aprendizaje activo.",
+      "estrategia_aula": "Poner al grupo en giro constante (estrategia Big Bang), pausas de diálogo y preguntas cruzadas entre filas.",
+      "capitulos_libro": "III, X, XIV",
+      "claves_bib": [
+        "freeman2014active",
+        "kirschner2006minimal"
+      ]
+    },
+    {
+      "id": 3,
+      "categoria": "Didáctica e instrucción",
+      "bulo_educativo": "«Quien domina su materia ya sabe enseñarla»",
+      "evidencia_cientifica": "El dominio técnico es necesario pero insuficiente sin saber traducir la materia a la mente del aprendiz (conocimiento didáctico del contenido).",
+      "estrategia_aula": "Desagregar conceptos, anticipar errores típicos del principiante y traducir ideas con analogías locales.",
+      "capitulos_libro": "VII, XI",
+      "claves_bib": [
+        "miao2024competency",
+        "kirschner2006minimal"
+      ]
+    },
+    {
+      "id": 4,
+      "categoria": "Lectoescritura y motricidad",
+      "bulo_educativo": "Agarre «trípode único» obligatorio al escribir",
+      "evidencia_cientifica": "En 120 escolares de 4.º grado, cuatro agarres maduros empataron en velocidad y legibilidad; solo importa si hay dolor o disgrafía.",
+      "estrategia_aula": "Intervenir únicamente ante dolor, fatiga precoz o trazo ilegible, sin perseguir dedos que ya escriben con soltura.",
+      "capitulos_libro": "XV",
+      "claves_bib": [
+        "ferrero2017crossed"
+      ]
+    },
+    {
+      "id": 5,
+      "categoria": "Lectoescritura y motricidad",
+      "bulo_educativo": "Letra cursiva obligatoria como prueba de madurez",
+      "evidencia_cientifica": "En 600 escolares, cursiva e imprenta empataron y el estilo mixto fue el más rápido; el estímulo cerebral es escribir a mano frente a teclear.",
+      "estrategia_aula": "Priorizar fluidez, legibilidad y propósito comunicativo real antes que planas ornamentales.",
+      "capitulos_libro": "XIII, XV",
+      "claves_bib": [
+        "ferrero2017crossed"
+      ]
+    },
+    {
+      "id": 6,
+      "categoria": "Lectoescritura y motricidad",
+      "bulo_educativo": "«Lateralidad cruzada» causa dislexia y fracaso escolar",
+      "evidencia_cientifica": "Metaanálisis de 26 estudios (3578 niños) descarta relación fiable con lectura, rendimiento escolar o inteligencia.",
+      "estrategia_aula": "Invertir el tiempo en conciencia fonémica conectada y fluidez lectora en lugar de terapias sin respaldo.",
+      "capitulos_libro": "XV",
+      "claves_bib": [
+        "ferrero2017crossed"
+      ]
+    },
+    {
+      "id": 7,
+      "categoria": "Evaluación y trayectoria",
+      "bulo_educativo": "Notas «cajón de sastre» (saber + conducta + uniforme)",
+      "evidencia_cientifica": "Más de un siglo de estudios documenta variaciones de 30–40 puntos entre evaluadores y graves sesgos de validez al mezclar saber académico con conducta y obediencia.",
+      "estrategia_aula": "Separar en columnas distintas qué aprendió el alumno de los acuerdos de puntualidad, orden o convivencia.",
+      "capitulos_libro": "II",
+      "claves_bib": [
+        "brookhart2016grading"
+      ]
+    },
+    {
+      "id": 8,
+      "categoria": "Evaluación y trayectoria",
+      "bulo_educativo": "Repetir el año escolar nivela al estudiante rezagado",
+      "evidencia_cientifica": "Repetir aumenta entre 20 % y 50 % el riesgo de deserción (de 2 a 11 veces más cuando ocurre en primaria).",
+      "estrategia_aula": "Detectar rezagos en la semana dos y activar nivelación temprana en lugar de repetir el mismo monólogo.",
+      "capitulos_libro": "X",
+      "claves_bib": [
+        "jimerson2001retention"
+      ]
+    },
+    {
+      "id": 9,
+      "categoria": "Evaluación y trayectoria",
+      "bulo_educativo": "Separar aulas rígidas de «buenos» y «flojos» (tracking)",
+      "evidencia_cientifica": "Metaanálisis de casi cien años hallaron efecto casi nulo entre cursos y daño severo sobre equidad y expectativas.",
+      "estrategia_aula": "Usar agrupación flexible temporal dentro del mismo salón y tutorías solidarias entre pares.",
+      "capitulos_libro": "X, XVI",
+      "claves_bib": [
+        "jimerson2001retention",
+        "brookhart2016grading"
+      ]
+    },
+    {
+      "id": 10,
+      "categoria": "Evaluación y trayectoria",
+      "bulo_educativo": "Sobrecarga de tareas para la casa en primaria",
+      "evidencia_cientifica": "Más de 60 estudios muestran curva plana en primaria para notas; en secundaria se estanca tras 1–2 horas por noche.",
+      "estrategia_aula": "Dosificar en primaria (regla orientativa de 10 min por grado) y sustituir planas que resuelve un bot.",
+      "capitulos_libro": "XVII",
+      "claves_bib": [
+        "ryan2000sdt",
+        "dunlosky2013techniques"
+      ]
+    },
+    {
+      "id": 11,
+      "categoria": "Motivación y aprendizaje",
+      "bulo_educativo": "Aprendizaje sin errores y premios tangibles universales",
+      "evidencia_cientifica": "Errar con esfuerzo previo y retroalimentación oportuna supera el estudio sin fallos, y los errores con alta convicción se fijan mejor tras corregirse (hipercorrección); los premios materiales esperados apagan el interés propio.",
+      "estrategia_aula": "Normalizar el «Club de errores épicos», dar retroalimentación accionable y evitar sobornos con fichas.",
+      "capitulos_libro": "IV, XIV, XV",
+      "claves_bib": [
+        "butterfield2001errors",
+        "metcalfe2017errors",
+        "deci1999rewards"
+      ]
+    },
+    {
+      "id": 12,
+      "categoria": "Neuromitos cognitivos",
+      "bulo_educativo": "Pirámide del aprendizaje (10 % al leer, 90 % al enseñar)",
+      "evidencia_cientifica": "Cifras inventadas en folletos corporativos y ajenas al Cono cualitativo de Dale; la ganancia real viene de recuperar lo aprendido desde la memoria.",
+      "estrategia_aula": "Aplicar «peajes de entrada» de tres preguntas, resúmenes sin apuntes y defensa oral breve.",
+      "capitulos_libro": "IV, VII, VIII",
+      "claves_bib": [
+        "letrud2018learning",
+        "roediger2006test",
+        "yang2021testing"
+      ]
+    },
+    {
+      "id": 13,
+      "categoria": "Neuromitos cognitivos",
+      "bulo_educativo": "Estilos VAK, Brain Gym, hemisferios, inteligencias múltiples, cerebro triuno y «10 %»",
+      "evidencia_cientifica": "Encuesta de 2026 registra 75,7 %–84,1 % de creencia docente frente a 0 % experto; resonancias en 1011 personas refutan hemisferios rígidos.",
+      "estrategia_aula": "Elegir medios según la materia (mapas visuales, audio en idiomas, teatro corporal) sin encasillar al niño.",
+      "capitulos_libro": "V, XV, XIX",
+      "claves_bib": [
+        "cerezo2026neuroscience",
+        "pashler2008learning",
+        "newton2020learning",
+        "nielsen2013evaluation"
+      ]
+    },
+    {
+      "id": 14,
+      "categoria": "Neuromitos cognitivos",
+      "bulo_educativo": "Efecto Mozart, cierre a los 3 años, lectura ultratemprana y falsa guerra global vs. silábico",
+      "evidencia_cientifica": "El efecto musical duró 10–15 min espaciales en 36 universitarios; la neuroplasticidad persiste y los niños de 7 años igualan a los de 5 hacia los 11.",
+      "estrategia_aula": "Conversar de tú a tú, narrar literatura local y trabajar conciencia fonémica conectada sin aprestamiento ansioso.",
+      "capitulos_libro": "XIII",
+      "claves_bib": [
+        "weisberg2008seductive",
+        "cerezo2026neuroscience"
+      ]
+    },
+    {
+      "id": 15,
+      "categoria": "Tecnología e IA educativa",
+      "bulo_educativo": "«Nativos digitales», multitarea, hardware mágico y celular inocuo",
+      "evidencia_cientifica": "La multitarea fragmenta la atención; en ICILS 2023 solo 4 %–32 % evalúa con rigor fuentes digitales; laptops sin currículo (OLPC) tuvieron efecto nulo.",
+      "estrategia_aula": "Enseñar verificación crítica explícita, usar tecnología con mediación y regular celulares en clase.",
+      "capitulos_libro": "VIII, IX, XII",
+      "claves_bib": [
+        "cristia2017technology",
+        "fraillon2024icils",
+        "bastani2025generative"
+      ]
+    },
+    {
+      "id": 16,
+      "categoria": "Tecnología e IA educativa",
+      "bulo_educativo": "Subrayador pasivo, detectores IA infalibles y meritocracia pura",
+      "evidencia_cientifica": "Releer engaña la memoria; en 14 detectores ninguno llegó al 80 % y sesgan a no nativos; en América Latina y el Caribe, 49,8 % de la variación matemática PISA se ubica entre países y escuelas.",
+      "estrategia_aula": "Pedir notas de campo crudas (acullico), defender ideas oralmente y construir puentes reales ante la desigualdad.",
+      "capitulos_libro": "I, XI, XII, XVII",
+      "claves_bib": [
+        "dunlosky2013techniques",
+        "weberwulff2023testing",
+        "liang2023detectors",
+        "yang2023anxiety"
+      ]
+    },
+    {
+      "id": 17,
+      "categoria": "Inclusión y neurodesarrollo",
+      "bulo_educativo": "«Sacar al gabinete» (pull-out) o push-in cosmético",
+      "evidencia_cientifica": "Metaanálisis y 280 estudios en 25 países (~4,8 millones de alumnos) muestran mejores logros adentro sin atrasar a pares.",
+      "estrategia_aula": "Coplanificar ajustes DUA y codocencia; reservar salidas breves solo para evaluación, calma aguda o preenseñanza.",
+      "capitulos_libro": "II",
+      "claves_bib": [
+        "brookhart2016grading",
+        "gregory2010authoritative"
+      ]
+    },
+    {
+      "id": 18,
+      "categoria": "Clima escolar y emoción",
+      "bulo_educativo": "Sacar al pasillo, mandar a regencia o mover de asiento por castigo",
+      "evidencia_cientifica": "El pasillo refuerza el escape conductual (refuerzo negativo); la exclusión eleva la deserción y erosiona la autoridad docente.",
+      "estrategia_aula": "Corregir en privado con baja intensidad, pactar acuerdos en aula y usar la rotación de asientos por proximidad preventiva.",
+      "capitulos_libro": "VIII",
+      "claves_bib": [
+        "gregory2010authoritative",
+        "vogel2016learning"
+      ]
+    },
+    {
+      "id": 19,
+      "categoria": "Clima escolar y emoción",
+      "bulo_educativo": "Rincón punitivo vs. «todo tiempo fuera traumatiza», y «no sonreír hasta mitad de año»",
+      "evidencia_cientifica": "La calma exige corregulación; una pausa breve serena no daña el apego (Dadds y Tully); la dureza fría logra solo obediencia superficial.",
+      "estrategia_aula": "Modelar la calma primero, usar pausas breves sin humillación y combinar límites firmes desde el día uno con calidez (autoritativo).",
+      "capitulos_libro": "XIII, XIV",
+      "claves_bib": [
+        "gregory2010authoritative",
+        "ryan2000sdt"
+      ]
+    },
+    {
+      "id": 20,
+      "categoria": "Clima escolar y emoción",
+      "bulo_educativo": "Quitar el recreo, castigo colectivo y semáforos públicos de caritas",
+      "evidencia_cientifica": "La AAP confirma que el recreo mejora atención y conducta; desde los 6 años el castigo colectivo se ve injusto; los semáforos estigmatizan sin eficacia empírica.",
+      "estrategia_aula": "Proteger el recreo como descanso vital, dirigir consecuencias al responsable y dar retroalimentación conductual privada.",
+      "capitulos_libro": "XIII, XIV, XVI",
+      "claves_bib": [
+        "gregory2010authoritative",
+        "pekrun2006control"
+      ]
+    },
+    {
+      "id": 21,
+      "categoria": "Inclusión y neurodesarrollo",
+      "bulo_educativo": "Diagnósticos exprés (TDAH/TEA), test web y autodiagnóstico algorítmico vs. negacionismo",
+      "evidencia_cientifica": "En TikTok, 52 % de videos de TDAH son engañosos y 73 % de autismo son inexactos o sobregeneralizados; las guías clínicas (AAP/NICE) exigen historia evolutiva temprana, contraste familia-escuela (dos entornos en TDAH) y diagnóstico diferencial, nunca un test web ni una semana apurada; la inflación diagnóstica colapsa especialistas y oculta hábitos o fallas didácticas (sin negar cuadros reales).",
+      "estrategia_aula": "Aplicar los 4 filtros conforme a la normativa de cada país: recibir informes con confidencialidad sin volverlos exención automática, exigir apoyos DUA desde el inicio, triangular con equipo interdisciplinario y revisar sueño, pantallas y enseñanza.",
+      "capitulos_libro": "II, XVI, Ap. I",
+      "claves_bib": [
+        "yeung2022tiktok",
+        "aragon2025autism",
+        "miao2023guidance"
+      ]
+    }
+  ]
+}
