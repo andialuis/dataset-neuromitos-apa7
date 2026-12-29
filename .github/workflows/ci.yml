@@ -5,6 +5,8 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    - cron: "0 12 1 * *"
   workflow_dispatch:
 
 permissions:
@@ -22,3 +24,14 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Ejecutar ejemplo reproducible de análisis
         run: python docs/ejemplo_analisis.py
+
+  verify-dois:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verificar resolución online de DOIs en doi.org
+        run: python validar_dataset.py --verify-dois
